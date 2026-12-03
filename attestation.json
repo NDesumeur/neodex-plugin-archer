@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.archer",
   "repo": "NDesumeur/neodex-plugin-archer",
-  "version": "1.3.0",
-  "sha256": "69d219bcf08d4f570f01803076a3f83c10e988a68172c551272e3c55ebc47af4",
-  "approvedAt": "2026-11-25T17:16:39.375Z",
+  "version": "1.3.1",
+  "sha256": "cdbd715ba198b9cc444c24f6db7cc4c2c3398812a9ed7cc5bd779e64d9ed3184",
+  "approvedAt": "2026-12-03T13:21:53.701Z",
   "neobase": ">=4.0.0",
-  "signature": "spwAIr6I/LhV8EVkTm9YIudV8wxHZ8qe2kecSysjg+EnqYosj9PlHrJNnCJgS6HX+JjnnQl1bXNs6VO5xE4tAg=="
+  "signature": "hkMWKYmazX2wefyDYjdm/ondHrAMnrRkhvlSrBpMpmU88hNj3mfYAepEM3Ad7jDT4q4hwaVHgn5nqfD7G9HDDA=="
 }
